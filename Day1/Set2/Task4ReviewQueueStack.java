@@ -196,3 +196,42 @@ public class Task4ReviewQueueStack {
         );
     }
 }
+
+// Output:
+
+// ===== MANUAL REVIEW QUEUE =====
+// Added to review queue: 100101
+// Added to review queue: 100102
+// Added to review queue: 100103
+// Current Review Queue:
+// 100101
+// 100102
+// 100103
+
+// Processing Reviews:
+// Reviewed Transaction: 100101
+// Reviewed Transaction: 100102
+// Current Review Queue:
+// 100103
+
+// ===== REVERSE LAST ADJUSTMENT =====
+// Adjustment recorded: Rs. 500.0
+// Adjustment recorded: Rs. 1000.0
+// Adjustment recorded: Rs. 250.0
+// Adjustment History:
+// Rs. 250.0
+// Rs. 1000.0
+// Rs. 500.0
+
+// Reversing Last Adjustment:
+// Reversed Adjustment: Rs. 250.0
+// Adjustment History:
+// Rs. 1000.0
+// Rs. 500.0
+
+// ===== EMPTY CONDITION TEST =====
+// Reviewed Transaction: 100103
+// Queue Empty: true
+// Reversed Adjustment: Rs. 1000.0
+// Reversed Adjustment: Rs. 500.0
+// Stack Empty: true
