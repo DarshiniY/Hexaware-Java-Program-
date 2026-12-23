@@ -105,3 +105,30 @@ public class Task3DoubleBooking {
         detectDuplicates();
     }
 }
+
+// Output:
+
+// ===== HOSPITAL APPOINTMENT CHECK =====
+// Appointment 101 accepted.
+// Appointment 102 accepted.
+// DOUBLE BOOKING DETECTED!
+// Appointment ID: 103
+// Patient ID: 1001
+// Doctor ID: 501
+// Date: 2026-12-22
+// Slot: 09:00
+// -----------------------------
+// Appointment 104 accepted.
+// Appointment 105 accepted.
+// Appointment 106 accepted.
+// DOUBLE BOOKING DETECTED!
+// Appointment ID: 107
+// Patient ID: 1002
+// Doctor ID: 502
+// Date: 2026-12-22
+// Slot: 09:00
+// -----------------------------
+
+// Total Appointments: 7
+// Duplicate Bookings: 2
+// Unique Bookings: 5
