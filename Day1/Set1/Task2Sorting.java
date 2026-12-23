@@ -208,3 +208,72 @@ public class Task2Sorting {
                 + (builtInEnd - builtInStart) + " ns");
     }
 }
+
+// Output:
+
+// ==================================
+//    TASK 2 - SORTING TECHNIQUES
+// ==================================
+// Existing CSV file found.
+// Dataset size: 10000
+
+// --- BUBBLE SORT ---
+// Bubble Sort Pass 1
+// 100001 - 100.0
+// 100003 - 120.0
+// 100004 - 130.0
+// 100005 - 140.0
+// 100006 - 150.0
+
+// Bubble Sort Pass 2
+// 100003 - 120.0
+// 100004 - 130.0
+// 100005 - 140.0
+// 100006 - 150.0
+// 100007 - 160.0
+
+// Bubble Sort Pass 3
+// 100004 - 130.0
+// 100005 - 140.0
+// 100006 - 150.0
+// 100007 - 160.0
+// 100008 - 170.0
+
+// Bubble Sort Time: 288808800 ns
+// Final Bubble Sort Result:
+// 101000 - 10090.0
+// 102000 - 10090.0
+// 103000 - 10090.0
+// 104000 - 10090.0
+// 105000 - 10090.0
+
+
+// --- MERGE SORT ---
+// Merge Sort Time: 8719000 ns
+// Final Merge Sort Result:
+// 101000 - 10090.0
+// 102000 - 10090.0
+// 103000 - 10090.0
+// 104000 - 10090.0
+// 105000 - 10090.0
+
+
+// --- BUILT-IN SORT ---
+// Built-in Sort Time: 14423200 ns
+// Final Built-in Sort Result:
+// 101000 - 10090.0
+// 102000 - 10090.0
+// 103000 - 10090.0
+// 104000 - 10090.0
+// 105000 - 10090.0
+
+
+// --- COMPLEXITY ---
+// Bubble Sort: O(n^2)
+// Merge Sort: O(n log n)
+// Built-in Java Sort: O(n log n)
+
+// --- PERFORMANCE COMPARISON ---
+// Bubble Sort: 288808800 ns
+// Merge Sort: 8719000 ns
+// Built-in Sort: 14423200 ns
