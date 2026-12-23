@@ -122,3 +122,64 @@ public class Task3Duplicates {
         detectDuplicates(transactions);
     }
 }
+
+// Output:
+
+// CSV file already exists.
+// Total Transactions: 100000
+// ===== DUPLICATE TRANSACTION REPORT =====
+
+// Duplicate Found:
+// Original: Transaction ID: 100999, Account ID: 5999, Amount: 1099.0, Merchant: Merchant99, Posting Date: 2026-12-23T01:39
+// Duplicate: Transaction ID: 101000, Account ID: 5999, Amount: 1099.0, Merchant: Merchant99, Posting Date: 2026-12-23T01:39:30
+// Time Difference: 30 seconds
+
+// Duplicate Found:
+// Original: Transaction ID: 101999, Account ID: 6999, Amount: 2099.0, Merchant: Merchant99, Posting Date: 2026-12-23T18:19
+// Duplicate: Transaction ID: 102000, Account ID: 6999, Amount: 2099.0, Merchant: Merchant99, Posting Date: 2026-12-23T18:19:30
+// Time Difference: 30 seconds
+
+// Duplicate Found:
+// Original: Transaction ID: 102999, Account ID: 7999, Amount: 3099.0, Merchant: Merchant99, Posting Date: 2026-12-24T10:59
+// Duplicate: Transaction ID: 103000, Account ID: 7999, Amount: 3099.0, Merchant: Merchant99, Posting Date: 2026-12-24T10:59:30
+// Time Difference: 30 seconds
+
+// Duplicate Found:
+// Original: Transaction ID: 103999, Account ID: 8999, Amount: 4099.0, Merchant: Merchant99, Posting Date: 2026-12-25T03:39
+// Duplicate: Transaction ID: 104000, Account ID: 8999, Amount: 4099.0, Merchant: Merchant99, Posting Date: 2026-12-25T03:39:30
+// Time Difference: 30 seconds
+
+// Duplicate Found:
+// Original: Transaction ID: 104999, Account ID: 9999, Amount: 5099.0, Merchant: Merchant99, Posting Date: 2026-12-25T20:19
+// Duplicate: Transaction ID: 105000, Account ID: 9999, Amount: 5099.0, Merchant: Merchant99, Posting Date: 2026-12-25T20:19:30
+// Time Difference: 30 seconds
+
+// Duplicate Found:
+// Original: Transaction ID: 105999, Account ID: 10999, Amount: 1099.0, Merchant: Merchant99, Posting Date: 2026-12-26T12:59
+// Duplicate: Transaction ID: 106000, Account ID: 10999, Amount: 1099.0, Merchant: Merchant99, Posting Date: 2026-12-26T12:59:30
+// Time Difference: 30 seconds
+
+// Duplicate Found:
+// Original: Transaction ID: 106999, Account ID: 11999, Amount: 2099.0, Merchant: Merchant99, Posting Date: 2026-12-27T05:39
+// Duplicate: Transaction ID: 107000, Account ID: 11999, Amount: 2099.0, Merchant: Merchant99, Posting Date: 2026-12-27T05:39:30
+// Time Difference: 30 seconds
+
+// Duplicate Found:
+// Original: Transaction ID: 107999, Account ID: 12999, Amount: 3099.0, Merchant: Merchant99, Posting Date: 2026-12-27T22:19
+// Duplicate: Transaction ID: 108000, Account ID: 12999, Amount: 3099.0, Merchant: Merchant99, Posting Date: 2026-12-27T22:19:30
+// Time Difference: 30 seconds
+
+// Duplicate Found:
+// Original: Transaction ID: 108999, Account ID: 13999, Amount: 4099.0, Merchant: Merchant99, Posting Date: 2026-12-28T14:59
+// Duplicate: Transaction ID: 109000, Account ID: 13999, Amount: 4099.0, Merchant: Merchant99, Posting Date: 2026-12-28T14:59:30
+// Time Difference: 30 seconds
+
+// Duplicate Found:
+// Original: Transaction ID: 109999, Account ID: 14999, Amount: 5099.0, Merchant: Merchant99, Posting Date: 2026-12-29T07:39
+// Duplicate: Transaction ID: 110000, Account ID: 14999, Amount: 5099.0, Merchant: Merchant99, Posting Date: 2026-12-29T07:39:30
+// Time Difference: 30 seconds
+
+// ===== SUMMARY =====
+// Total Transactions Checked: 100000
+// Duplicate Pairs Found: 100
+// Duplicate Details Printed: 10
