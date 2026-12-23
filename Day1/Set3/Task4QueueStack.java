@@ -203,3 +203,37 @@ public class Task4QueueStack {
         recentHistory.display();
     }
 }
+
+// Output:
+
+// ===== WALK-IN QUEUE =====
+// Patient 1001 joined the queue.
+// Patient 1002 joined the queue.
+// Patient 1003 joined the queue.
+// Current Walk-in Queue:
+// 1001
+// 1002
+// 1003
+
+// Next patient: 1001
+// Serving patient: 1001
+// Serving patient: 1002
+// Patient 1004 joined the queue.
+// Current Walk-in Queue:
+// 1003
+// 1004
+
+// ===== RECENT PATIENT HISTORY =====
+// Patient 1001 viewed.
+// Patient 1002 viewed.
+// Patient 1003 viewed.
+// Recently Viewed Patients (Newest First):
+// 1003
+// 1002
+// 1001
+
+// Most Recent Patient: 1003
+// Removing Recent Patient: 1003
+// Recently Viewed Patients (Newest First):
+// 1002
+// 1001
