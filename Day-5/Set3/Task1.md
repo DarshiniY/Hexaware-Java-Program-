@@ -98,5 +98,3 @@ The hospital stores all visit details in one wide table containing:
 ## 7. Result
 
 The hospital database is normalised to 3NF by separating patient, doctor, department, visit and billing information into five related tables. This reduces data duplication and avoids insertion, update and deletion anomalies.
-
-The hospital database is normalised to 3NF by separating patient, doctor, department, visit and billing information into five related tables. This reduces data duplication and avoids insertion, update and deletion anomalies.
