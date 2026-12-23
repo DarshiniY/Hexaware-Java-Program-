@@ -258,3 +258,51 @@ public class Task5AppointmentDP {
         }
     }
 }
+
+// Output:
+
+// ===== ORIGINAL APPOINTMENTS =====
+// Appointment 1 | Patient: Arun | 09:00 - 10:00 | Duration: 60 minutes
+// Appointment 2 | Patient: Priya | 09:30 - 11:00 | Duration: 90 minutes
+// Appointment 3 | Patient: Kumar | 10:00 - 10:30 | Duration: 30 minutes
+// Appointment 4 | Patient: Divya | 10:30 - 12:00 | Duration: 90 minutes
+// Appointment 5 | Patient: Rahul | 11:00 - 11:30 | Duration: 30 minutes
+// Appointment 6 | Patient: Meena | 12:00 - 13:00 | Duration: 60 minutes
+// Appointment 7 | Patient: Vijay | 09:00 - 12:30 | Duration: 210 minutes
+// Appointment 8 | Patient: Anu | 11:30 - 12:00 | Duration: 30 minutes
+
+// ===== APPOINTMENTS SORTED BY END TIME =====
+// Appointment 1 | Patient: Arun | 09:00 - 10:00 | Duration: 60 minutes
+// Appointment 3 | Patient: Kumar | 10:00 - 10:30 | Duration: 30 minutes
+// Appointment 2 | Patient: Priya | 09:30 - 11:00 | Duration: 90 minutes
+// Appointment 5 | Patient: Rahul | 11:00 - 11:30 | Duration: 30 minutes
+// Appointment 4 | Patient: Divya | 10:30 - 12:00 | Duration: 90 minutes
+// Appointment 8 | Patient: Anu | 11:30 - 12:00 | Duration: 30 minutes
+// Appointment 7 | Patient: Vijay | 09:00 - 12:30 | Duration: 210 minutes
+// Appointment 6 | Patient: Meena | 12:00 - 13:00 | Duration: 60 minutes
+
+// DP Table:
+// 0 1 2 2 3 3 4 4 5 
+
+// ===== DYNAMIC PROGRAMMING RESULT =====
+// Appointment 1 | Patient: Arun | 09:00 - 10:00 | Duration: 60 minutes
+// Appointment 3 | Patient: Kumar | 10:00 - 10:30 | Duration: 30 minutes
+// Appointment 5 | Patient: Rahul | 11:00 - 11:30 | Duration: 30 minutes
+// Appointment 8 | Patient: Anu | 11:30 - 12:00 | Duration: 30 minutes
+// Appointment 6 | Patient: Meena | 12:00 - 13:00 | Duration: 60 minutes
+// Maximum Appointments: 5
+
+// ===== GREEDY ALGORITHM RESULT =====
+// Appointment 1 | Patient: Arun | 09:00 - 10:00 | Duration: 60 minutes
+// Appointment 3 | Patient: Kumar | 10:00 - 10:30 | Duration: 30 minutes
+// Appointment 5 | Patient: Rahul | 11:00 - 11:30 | Duration: 30 minutes
+// Appointment 8 | Patient: Anu | 11:30 - 12:00 | Duration: 30 minutes
+// Appointment 6 | Patient: Meena | 12:00 - 13:00 | Duration: 60 minutes
+// Maximum Appointments: 5
+
+// ===== PERFORMANCE COMPARISON =====
+// DP Maximum Appointments: 5
+// Greedy Maximum Appointments: 5
+// DP Execution Time: 1538400 ns
+// Greedy Execution Time: 10900 ns
+// Both algorithms found the same maximum count.
