@@ -152,33 +152,33 @@ public class Task5Refund {
     }
 }
 
-Output:
+// Output:
 
-===== PART 1: INDIAN CURRENCY =====
-Refund Amount: Rs. 1867
-Greedy Denomination Breakdown:
-Rs. 500 x 3
-Rs. 200 x 1
-Rs. 100 x 1
-Rs. 50 x 1
-Rs. 10 x 1
-Rs. 5 x 1
-Rs. 2 x 1
-Total Notes/Coins: 9
+// ===== PART 1: INDIAN CURRENCY =====
+// Refund Amount: Rs. 1867
+// Greedy Denomination Breakdown:
+// Rs. 500 x 3
+// Rs. 200 x 1
+// Rs. 100 x 1
+// Rs. 50 x 1
+// Rs. 10 x 1
+// Rs. 5 x 1
+// Rs. 2 x 1
+// Total Notes/Coins: 9
 
-===== PART 2: GREEDY FAILURE =====
-Denominations: 4, 3, 1
-Refund Amount: 6
+// ===== PART 2: GREEDY FAILURE =====
+// Denominations: 4, 3, 1
+// Refund Amount: 6
 
-Greedy Algorithm:
-Refund Amount: Rs. 6
-Greedy Denomination Breakdown:
-Rs. 4 x 1
-Rs. 1 x 2
-Total Notes/Coins: 3
+// Greedy Algorithm:
+// Refund Amount: Rs. 6
+// Greedy Denomination Breakdown:
+// Rs. 4 x 1
+// Rs. 1 x 2
+// Total Notes/Coins: 3
 
-Dynamic Programming:
-Minimum Notes/Coins: 2
-DP Denomination Breakdown:
-Rs. 3 x 1
-Rs. 3 x 1
+// Dynamic Programming:
+// Minimum Notes/Coins: 2
+// DP Denomination Breakdown:
+// Rs. 3 x 1
+// Rs. 3 x 1
