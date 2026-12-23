@@ -125,3 +125,24 @@ public class Task1Searching {
         }
     }
 }
+
+// Output:
+
+// ===== HOSPITAL PATIENT SEARCH =====
+// Total Patients: 20000
+// Total Lookups: 1000
+
+// ----- LINEAR SEARCH -----
+// Patients Found: 1000
+// Total Comparisons: 9991000
+// Execution Time: 24714000 ns
+
+// ----- BINARY SEARCH -----
+// Patients Found: 1000
+// Total Comparisons: 13397
+// Execution Time: 774400 ns
+
+// ----- COMPARISON -----
+// Linear Search Time: 24714000 ns
+// Binary Search Time: 774400 ns
+// Binary Search is faster in this run.
