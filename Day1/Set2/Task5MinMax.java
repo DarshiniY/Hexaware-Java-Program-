@@ -202,3 +202,26 @@ public class Task5MinMax {
         );
     }
 }
+
+// Output:
+
+// CSV file already exists.
+// Total Transactions: 100000
+
+// ===== BRUTE FORCE =====
+// Lowest Amount: Rs. 101.0
+// Highest Amount: Rs. 5099.0
+// Comparisons: 199998
+// Execution Time: 13573000 ns
+
+// ===== DIVIDE AND CONQUER =====
+// Lowest Amount: Rs. 101.0
+// Highest Amount: Rs. 5099.0
+// Comparisons: 165534
+// Execution Time: 10082400 ns
+
+// ===== FINAL COMPARISON =====
+// Brute Force Result Matches: true
+// Brute Force Comparisons: 199998
+// Divide and Conquer Comparisons: 165534
+
