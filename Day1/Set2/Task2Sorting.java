@@ -188,3 +188,40 @@ public class Task2Sorting {
         );
     }
 }
+
+// Output:
+
+// CSV file already exists.
+// Account ID: 5001
+// Total Statement Transactions: 10
+
+// ===== INSERTION SORT =====
+// Transaction ID: 100001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2026-12-22T09:01
+// Transaction ID: 110001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2026-12-29T07:41
+// Transaction ID: 120001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-01-05T06:21
+// Transaction ID: 130001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-01-12T05:01
+// Transaction ID: 140001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-01-19T03:41
+// Transaction ID: 150001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-01-26T02:21
+// Transaction ID: 160001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-02-02T01:01
+// Transaction ID: 170001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-02-08T23:41
+// Transaction ID: 180001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-02-15T22:21
+// Transaction ID: 190001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-02-22T21:01
+// Execution Time: 33600 ns
+
+// ===== MERGE SORT =====
+// Transaction ID: 100001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2026-12-22T09:01
+// Transaction ID: 110001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2026-12-29T07:41
+// Transaction ID: 120001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-01-05T06:21
+// Transaction ID: 130001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-01-12T05:01
+// Transaction ID: 140001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-01-19T03:41
+// Transaction ID: 150001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-01-26T02:21
+// Transaction ID: 160001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-02-02T01:01
+// Transaction ID: 170001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-02-08T23:41
+// Transaction ID: 180001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-02-15T22:21
+// Transaction ID: 190001, Account ID: 5001, Amount: 101.0, Merchant: Merchant1, Posting Date: 2027-02-22T21:01
+// Execution Time: 56400 ns
+
+// ===== COMPARISON =====
+// Both sorting results match: true
+// Insertion Sort: O(n^2) average and worst case
+// Merge Sort: O(n log n) in all cases
