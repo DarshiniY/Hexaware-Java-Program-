@@ -186,3 +186,45 @@ public class Task2Sorting {
                 + quickTime + " ns");
     }
 }
+
+// Output:
+
+// ===== ORIGINAL APPOINTMENTS =====
+// Appointment ID: 1 | Patient: Arun | Urgency: MEDIUM | Arrival Time: 900
+// Appointment ID: 2 | Patient: Priya | Urgency: CRITICAL | Arrival Time: 1030
+// Appointment ID: 3 | Patient: Kumar | Urgency: HIGH | Arrival Time: 915
+// Appointment ID: 4 | Patient: Divya | Urgency: LOW | Arrival Time: 845
+// Appointment ID: 5 | Patient: Rahul | Urgency: CRITICAL | Arrival Time: 900
+// Appointment ID: 6 | Patient: Meena | Urgency: HIGH | Arrival Time: 1000
+// Appointment ID: 7 | Patient: Vijay | Urgency: MEDIUM | Arrival Time: 830
+// Appointment ID: 8 | Patient: Anu | Urgency: LOW | Arrival Time: 1100
+
+// ===== SELECTION SORT RESULT =====
+// Appointment ID: 5 | Patient: Rahul | Urgency: CRITICAL | Arrival Time: 900
+// Appointment ID: 2 | Patient: Priya | Urgency: CRITICAL | Arrival Time: 1030
+// Appointment ID: 3 | Patient: Kumar | Urgency: HIGH | Arrival Time: 915
+// Appointment ID: 6 | Patient: Meena | Urgency: HIGH | Arrival Time: 1000
+// Appointment ID: 7 | Patient: Vijay | Urgency: MEDIUM | Arrival Time: 830
+// Appointment ID: 1 | Patient: Arun | Urgency: MEDIUM | Arrival Time: 900
+// Appointment ID: 4 | Patient: Divya | Urgency: LOW | Arrival Time: 845
+// Appointment ID: 8 | Patient: Anu | Urgency: LOW | Arrival Time: 1100
+// Selection Sort Swaps: 4
+// Selection Sort Time: 31600 ns
+
+// ===== QUICK SORT RESULT =====
+// Appointment ID: 5 | Patient: Rahul | Urgency: CRITICAL | Arrival Time: 900
+// Appointment ID: 2 | Patient: Priya | Urgency: CRITICAL | Arrival Time: 1030
+// Appointment ID: 3 | Patient: Kumar | Urgency: HIGH | Arrival Time: 915
+// Appointment ID: 6 | Patient: Meena | Urgency: HIGH | Arrival Time: 1000
+// Appointment ID: 7 | Patient: Vijay | Urgency: MEDIUM | Arrival Time: 830
+// Appointment ID: 1 | Patient: Arun | Urgency: MEDIUM | Arrival Time: 900
+// Appointment ID: 4 | Patient: Divya | Urgency: LOW | Arrival Time: 845
+// Appointment ID: 8 | Patient: Anu | Urgency: LOW | Arrival Time: 1100
+// Quick Sort Swaps: 8
+// Quick Sort Time: 20000 ns
+
+// ===== PERFORMANCE COMPARISON =====
+// Selection Sort Swaps: 4
+// Quick Sort Swaps: 8
+// Selection Sort Time: 31600 ns
+// Quick Sort Time: 20000 ns
