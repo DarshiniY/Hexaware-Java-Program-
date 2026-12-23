@@ -188,3 +188,36 @@ public class Task1Searching {
         System.out.println("Binary Search requires sorted data.");
     }
 }
+
+
+// Output:
+
+// Existing CSV file found.
+// ====================================
+//        RETAIL ORDER DESK
+//        TASK 1 - SEARCHING
+// ====================================
+// Total orders loaded: 50000
+
+// --- LINEAR SEARCH ---
+// Order ID: 150000 | Customer ID: 5499 | Amount: 10090.00 | Created At: 2027-01-24T03:19
+
+// Sorting time for Binary Search: 7362100 ns
+
+// --- BINARY SEARCH ---
+// Order ID: 150000 | Customer ID: 5499 | Amount: 10090.00 | Created At: 2027-01-24T03:19
+
+// --- PERFORMANCE COMPARISON ---
+// Dataset size: 50000
+// Search iterations: 1000
+// Linear Search total time: 167096500 ns
+// Linear Search average: 167096.5 ns
+// Binary Search total time: 760700 ns
+// Binary Search average: 760.7 ns
+
+// Benchmark checksum: 300000000
+
+// --- COMPLEXITY ---
+// Linear Search: O(n)
+// Binary Search: O(log n)
+// Binary Search requires sorted data.
