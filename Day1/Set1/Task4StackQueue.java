@@ -213,3 +213,60 @@ public class Task4StackQueue {
         System.out.println("Built-in LinkedList Queue Dequeue: O(1)");
     }
 }
+
+// Output:
+
+// ====================================
+//     TASK 4 - STACK AND QUEUE
+// ====================================
+// Existing CSV file found.
+
+// --- CUSTOM STACK ---
+// Orders pushed: 3
+// Last edited order:
+// Order ID: 100003 | Customer ID: 502 | Amount: 120.00 | Created At: 2026-12-20T10:02
+
+// Undo last order edit:
+// Order ID: 100003 | Customer ID: 502 | Amount: 120.00 | Created At: 2026-12-20T10:02
+// Remaining orders: 2
+
+// --- CUSTOM QUEUE ---
+// Orders in dispatch line: 3
+// Next order for dispatch:
+// Order ID: 100001 | Customer ID: 500 | Amount: 100.00 | Created At: 2026-12-20T10:00
+
+// Dispatched order:
+// Order ID: 100001 | Customer ID: 500 | Amount: 100.00 | Created At: 2026-12-20T10:00
+// Remaining orders: 2
+
+// --- BUILT-IN STACK ---
+// Stack size: 3
+// Top order:
+// Order ID: 100003 | Customer ID: 502 | Amount: 120.00 | Created At: 2026-12-20T10:02
+// Undo operation:
+// Order ID: 100003 | Customer ID: 502 | Amount: 120.00 | Created At: 2026-12-20T10:02
+// Remaining orders: 2
+
+// --- BUILT-IN QUEUE ---
+// Queue size: 3
+// Next dispatch order:
+// Order ID: 100001 | Customer ID: 500 | Amount: 100.00 | Created At: 2026-12-20T10:00
+// Dispatch operation:
+// Order ID: 100001 | Customer ID: 500 | Amount: 100.00 | Created At: 2026-12-20T10:00
+// Remaining orders: 2
+
+// --- COMPARISON ---
+// Custom Stack: LIFO
+// Built-in Stack: LIFO
+// Custom Queue: FIFO
+// Built-in Queue: FIFO
+
+// --- COMPLEXITY ---
+// Custom Stack Push: O(1) amortized
+// Custom Stack Pop: O(1)
+// Built-in Stack Push: O(1) amortized
+// Built-in Stack Pop: O(1)
+// Custom ArrayList Queue Enqueue: O(1) amortized
+// Custom ArrayList Queue Dequeue: O(n)
+// Built-in LinkedList Queue Enqueue: O(1)
+// Built-in LinkedList Queue Dequeue: O(1)
