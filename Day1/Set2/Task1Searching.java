@@ -137,3 +137,23 @@ public class Task1Searching {
         );
     }
 }
+
+// Output:
+
+// CSV file already exists.
+// Total Transactions: 100000
+
+// ===== BINARY SEARCH =====
+// Best Case Comparisons: 1
+// Average Case Comparisons: 15.69
+// Worst Case Comparisons: 17
+
+// ===== LINEAR SEARCH =====
+// Best Case Comparisons: 1
+// Average Case Comparisons: 50000.50
+// Worst Case Comparisons: 100000
+
+// ===== SEARCH RESULT =====
+// Searching Transaction ID: 150000
+// Binary Search Comparisons: 1
+// Linear Search Comparisons: 50000
